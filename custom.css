@@ -85,8 +85,9 @@ body { font-size: 15px; }
 .mission { margin: 0 0 14px; padding-left: 12px; border-left: 3px solid var(--accent); font-size: 19px; line-height: 1.4; font-style: italic; color: #123a38; }
 @media (max-width: 720px) { .mission { text-align: left; } }
 
-.fun { display: inline-flex; align-items: center; gap: 14px; max-width: 480px; padding: 12px 16px; border-radius: 10px;
+.fun { display: flex; align-items: center; gap: 14px; max-width: 480px; padding: 12px 16px; border-radius: 10px;
   background: var(--card); border: 1px solid var(--line); color: var(--text-muted); font-size: 13.5px; line-height: 1.5; transition: border-color .15s; }
+.fun + .fun { margin-top: 12px; }
 .fun svg { width: 48px; height: 48px; flex: none; }
 .fun strong { display: block; font-size: 14.5px; color: #13243a; }
 .fun .go { color: var(--accent); font-size: 18px; transition: transform .15s; }
